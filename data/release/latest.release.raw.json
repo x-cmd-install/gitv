@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 3523578,
       "digest": "sha256:507f68d4a7a87efff8aa4bc9b1cf09e1cc86580a276781d1387d0c82858c51f9",
-      "download_count": 13,
+      "download_count": 21,
       "created_at": "2026-06-28T08:35:08Z",
       "updated_at": "2026-06-28T08:35:09Z",
       "browser_download_url": "https://github.com/JayanAXHF/gitv/releases/download/gitv-tui-v0.4.5/gitv-x86_64-pc-windows-msvc.zip"
